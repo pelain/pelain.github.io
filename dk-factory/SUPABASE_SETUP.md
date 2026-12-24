@@ -46,7 +46,7 @@ DK Factory 포털의 **댓글 · 대댓글 · 좋아요**를 모든 방문자가
 
 ### 방법 A · 직접 넣기 (GitHub 웹에서)
 
-1. GitHub 저장소 `pelain/dk-factory` → **`js/config.js`** 파일 클릭
+1. GitHub 저장소 `pelain/pelain.github.io` → **`dk-factory/js/config.js`** 파일 클릭
 2. 오른쪽 위 **연필(Edit)** 아이콘 클릭
 3. 두 줄을 아래처럼 채웁니다
 

@@ -4,8 +4,14 @@
 AI 드라마 웹툰을 한곳에 모은 정적 웹사이트입니다.
 
 - **배포 주소**: <https://pelain.github.io/dk-factory/>
-- **저장소**: <https://github.com/pelain/dk-factory>
+- **저장 위치**: <https://github.com/pelain/pelain.github.io> 저장소의 `dk-factory/` 폴더 (GitHub Pages `main` / 루트에서 서빙)
 - 빌드 도구 없음 — 순수 **HTML / CSS / JS**. 파일만 열어도 미리보기 됩니다.
+
+> 📌 Pickle GitHub 앱 권한으로는 새 저장소를 만들 수 없어(`createRepository` 불가) 이미 Pages가 켜져 있는
+> `pelain/pelain.github.io` 저장소의 `dk-factory/` 폴더에 올렸습니다. 그래서 공개 주소는 별도 저장소
+> `pelain/dk-factory`를 만들었을 때와 **똑같이** `https://pelain.github.io/dk-factory/` 입니다.
+> 나중에 별도 저장소로 분리하고 싶으면 `pelain/dk-factory`를 만든 뒤 이 폴더 내용을 그 저장소 루트에 올리고
+> Pages(`main` / `/`)를 켜면 같은 주소로 그대로 서빙됩니다.
 
 ---
 
@@ -99,6 +105,6 @@ python3 -m http.server 8000
 
 ## 배포 정보
 
-- GitHub Pages — `main` 브랜치 루트(`/`)에서 서빙
+- GitHub Pages — `pelain/pelain.github.io` 의 `main` 브랜치 루트(`/`)에서 서빙 (`dk-factory/` 하위 경로)
 - 워크플로 파일 없음 (빌드 불필요)
 - 모든 앱 소개 문구는 각 앱의 공개 스토어 설명을 바탕으로 정리했습니다.

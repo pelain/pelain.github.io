@@ -11,6 +11,7 @@
       key: 'watermarble',
       name: '물방울 알림',
       en: 'WaterMarble',
+      sub: '알림을 물방울로',
       pkg: 'com.watermarble.droplet',
       tagline: '새 알림이 화면 맨 위에 물방울로 맺혀요',
       store: 'https://play.google.com/store/apps/details?id=com.watermarble.droplet',
@@ -30,7 +31,8 @@
     {
       key: 'gilwiro',
       name: '길위로',
-      en: 'Gilwiro · 하루 기록, 지도 위의 일기',
+      en: 'Gilwiro',
+      sub: '하루 기록, 지도 위의 일기',
       pkg: 'com.gilwiro.app',
       tagline: '걸은 길 위에 사진·쓴 돈·들은 노래를 모아, 오늘 하루를 지도 위의 일기로 남겨요',
       store: 'https://play.google.com/store/apps/details?id=com.gilwiro.app',
@@ -50,7 +52,8 @@
     {
       key: 'walkerrunner',
       name: '동네에서 뛰자',
-      en: 'Run My Town · 산책·러닝 코스 추천',
+      en: 'Run My Town',
+      sub: '산책·러닝 코스 추천',
       pkg: 'com.walkerrunner.app',
       tagline: '우리 동네에서 바로 출발! 산책·러닝 코스 추천부터 운동 기록 캘린더까지',
       store: 'https://play.google.com/store/apps/details?id=com.walkerrunner.app',
@@ -71,7 +74,8 @@
     {
       key: 'koreainsight',
       name: '한국을 보다',
-      en: 'Korea Insight · 영문 스토어: Korea Heritage: Stamp Tour Map',
+      en: 'Korea Insight',
+      sub: '국보·보물 전시 지도',
       pkg: 'com.heritagemap.app',
       tagline: '국보·보물 전시를 지도에서 찾고, 다녀온 곳마다 도장을 모아요',
       store: 'https://play.google.com/store/apps/details?id=com.heritagemap.app',
@@ -290,7 +294,7 @@
       '<section class="app-hero">' +
         '<img class="app-icon app-icon-lg" src="' + esc(a.icon) + '" alt="' + esc(a.name) + ' 앱 아이콘" width="84" height="84">' +
         '<div class="app-hero-body">' +
-          '<div class="en">' + esc(a.en) + '</div>' +
+          '<div class="en">' + esc(a.en + (a.sub ? ' · ' + a.sub : '')) + '</div>' +
           '<h1>' + esc(a.name) + '</h1>' +
           '<p>' + esc(a.tagline) + '</p>' +
           '<div class="meta-row"><span class="chip">Google Play</span><span class="chip">' + esc(a.pkg) + '</span><span class="chip chip-ok">서버 없음 · 기기 안 처리</span></div>' +
