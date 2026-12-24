@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DK Factory · 작은 밤 공방</title>
+  <meta name="description" content="DK Factory · 작은 밤 공방 — 1인 인디 앱 개발자 공방소장의 안드로이드 앱 4종, 웹툰 「한국 보물 찾기」와 「일상과 일기」, AI 드라마 웹툰을 한곳에서.">
+  <meta name="theme-color" content="#101427">
+  <meta property="og:title" content="DK Factory · 작은 밤 공방">
+  <meta property="og:description" content="앱 4종, 웹툰 「한국 보물 찾기」·「일상과 일기」, AI 드라마 웹툰을 한곳에서.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // 깜빡임 없이 테마 적용 (저장된 값 → 시스템 설정 순)
+    (function () {
+      try {
+        var t = localStorage.getItem('dkf_theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = 'light'; }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#/" aria-label="DK Factory · 작은 밤 공방 홈">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#141a33"/>
+          <circle cx="32" cy="34" r="22" fill="#fbbf24" opacity=".16"/>
+          <rect x="24" y="15" width="16" height="6" rx="2.5" fill="#e5e7eb"/>
+          <rect x="25" y="23" width="14" height="20" rx="7" fill="#fbbf24"/>
+          <rect x="24" y="45" width="16" height="6" rx="2.5" fill="#e5e7eb"/>
+          <circle cx="32" cy="33" r="4.5" fill="#fff7d6" opacity=".9"/>
+        </svg>
+        <span class="brand-text">
+          <span>DK Factory</span>
+          <small>작은 밤 공방 · 공방소장</small>
+        </span>
+      </a>
+
+      <nav class="top-nav" aria-label="주요 메뉴">
+        <a href="#/" data-nav="home">홈</a>
+        <a href="#/apps" data-nav="apps">앱 소개</a>
+        <a href="#/webtoon" data-nav="webtoon">웹툰</a>
+        <a href="#/drama" data-nav="drama">AI 드라마</a>
+      </nav>
+
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="다크/라이트 모드 전환" title="다크/라이트 모드 전환">🌙</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="view" class="container">
+      <noscript>
+        <p style="padding:24px">이 포털은 JavaScript로 동작합니다. 브라우저에서 JavaScript를 켜 주세요.</p>
+      </noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#/">
+            <span class="brand-text"><span>DK Factory · 작은 밤 공방</span><small>공방소장</small></span>
+          </a>
+          <p>안드로이드 앱과 웹툰, 이야기를 직접 만들어 세상에 내놓는 1인 공방입니다. 모든 앱은 서버 없이 기기 안에서 동작합니다.</p>
+        </div>
+        <div class="footer-col">
+          <h3>둘러보기</h3>
+          <ul>
+            <li><a href="#/apps">앱 소개 (4종)</a></li>
+            <li><a href="#/webtoon">웹툰 · 한국 보물 찾기</a></li>
+            <li><a href="#/webtoon/diary">웹툰 · 일상과 일기</a></li>
+            <li><a href="#/drama">AI 드라마 웹툰</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>채널</h3>
+          <ul>
+            <li><a href="https://www.youtube.com/@DKFactory-Lee" target="_blank" rel="noopener">YouTube · DK Factory</a></li>
+            <li><a href="https://www.youtube.com/@KoreaHeritageTour" target="_blank" rel="noopener">YouTube · Korea Heritage Tour</a></li>
+            <li><a href="https://blog.naver.com/croloss" target="_blank" rel="noopener">네이버 블로그 · 작은 밤 공방</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 DK Factory · 작은 밤 공방</span>
+        <span>댓글과 좋아요는 GitHub 로그인 없이 누구나 남길 수 있습니다.</span>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="하단 메뉴">
+    <a href="#/" data-nav="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+      홈
+    </a>
+    <a href="#/apps" data-nav="apps">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8"/></svg>
+      앱
+    </a>
+    <a href="#/webtoon" data-nav="webtoon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15.5H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/><path d="M8.5 7.5h7"/><path d="M8.5 11h5"/></svg>
+      웹툰
+    </a>
+    <a href="#/drama" data-nav="drama">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="m10 9 4.5 3L10 15z"/></svg>
+      AI 드라마
+    </a>
+  </nav>
+
+  <script src="data/catalog.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/comments.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
